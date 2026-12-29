@@ -1,4 +1,4 @@
-import EventEmitter from 'eventemitter3';
+import { EventEmitter } from 'eventemitter3';
 import type Stats from 'stats-accumulator';
 import Memory from './MemoryTest.ts';
 import Operations from './OperationsTest.ts';
