@@ -1,11 +1,11 @@
 import { EventEmitter } from 'eventemitter3';
 import type Stats from 'stats-accumulator';
-import Memory from './MemoryTest.ts';
-import Operations from './OperationsTest.ts';
+import Memory from './memory-test.ts';
+import Operations from './operations-test.ts';
 import type { RunOptions, RunResult, Test, TestFn } from './types.ts';
 
-export { default as MemoryTest } from './MemoryTest.ts';
-export { default as OperationsTest } from './OperationsTest.ts';
+export { default as MemoryTest } from './memory-test.ts';
+export { default as OperationsTest } from './operations-test.ts';
 export * from './types.ts';
 
 export type TestType = 'Memory' | 'Operations';
